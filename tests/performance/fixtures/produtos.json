@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "busca": "notebook"
+  },
+  {
+    "id": 252,
+    "busca": "smartphone"
+  },
+  {
+    "id": 503,
+    "busca": "headphone"
+  },
+  {
+    "id": 754,
+    "busca": "keyboard"
+  },
+  {
+    "id": 1005,
+    "busca": "monitor"
+  },
+  {
+    "id": 1256,
+    "busca": "livro"
+  },
+  {
+    "id": 1507,
+    "busca": "cadeira"
+  },
+  {
+    "id": 1758,
+    "busca": "camera"
+  },
+  {
+    "id": 2009,
+    "busca": "tv"
+  },
+  {
+    "id": 2260,
+    "busca": "shoes"
+  },
+  {
+    "id": 2511,
+    "busca": "notebook"
+  },
+  {
+    "id": 2762,
+    "busca": "smartphone"
+  },
+  {
+    "id": 3013,
+    "busca": "headphone"
+  },
+  {
+    "id": 3264,
+    "busca": "keyboard"
+  },
+  {
+    "id": 3515,
+    "busca": "monitor"
+  },
+  {
+    "id": 3766,
+    "busca": "livro"
+  },
+  {
+    "id": 4017,
+    "busca": "cadeira"
+  },
+  {
+    "id": 4268,
+    "busca": "camera"
+  },
+  {
+    "id": 4519,
+    "busca": "tv"
+  },
+  {
+    "id": 4770,
+    "busca": "shoes"
+  }
+]
