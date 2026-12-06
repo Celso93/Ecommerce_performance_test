@@ -14,13 +14,6 @@ export function registrarMetricas(metricas, resposta, statusEsperado) {
   metricas.erros.add(resposta.status !== statusEsperado);
 }
 
-export const metricasStatus = criarMetricas('status');
 export const metricasCadastro = criarMetricas('cadastro');
-export const metricasLogin = criarMetricas('login');
 export const metricasProduto = criarMetricas('produto');
-export const metricasBusca = criarMetricas('busca');
-export const metricasCarrinho = criarMetricas('carrinho');
 export const metricasPedido = criarMetricas('pedido');
-
-export const metricasSetupCadastro = criarMetricas('setup_cadastro');
-export const metricasSetupLogin = criarMetricas('setup_login');

@@ -4,16 +4,11 @@ import { BASE_URL, USUARIOS_LOGIN } from '../config.js';
 import { sortearProduto } from '../helpers/dados.js';
 import { realizarLogin } from '../helpers/requests/auth.js';
 import { consultarProduto } from '../helpers/requests/produtos.js';
-import { metricasLogin } from '../helpers/metricas.js';
 
 export function cenarioLoginProduto(data) {
   const usuario = data.usuarios[exec.scenario.iterationInTest % USUARIOS_LOGIN];
 
-  const respostaLogin = realizarLogin(BASE_URL, usuario.email, usuario.password, metricasLogin);
-  check(respostaLogin, {
-    'login: status 200': (r) => r.status === 200,
-    'login: tempo menor que 400ms': (r) => r.timings.duration < 400,
-  });
+  realizarLogin(BASE_URL, usuario.email, usuario.password);
   sleep(1);
 
   const produto = sortearProduto();

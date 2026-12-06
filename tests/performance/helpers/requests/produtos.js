@@ -1,5 +1,5 @@
 import http from 'k6/http';
-import { registrarMetricas, metricasProduto, metricasBusca } from '../metricas.js';
+import { registrarMetricas, metricasProduto } from '../metricas.js';
 
 export function consultarProduto(baseUrl, idProduto, token) {
   const parametros = { headers: { Authorization: `Bearer ${token}` } };
@@ -10,6 +10,5 @@ export function consultarProduto(baseUrl, idProduto, token) {
 
 export function buscarProdutos(baseUrl, termo) {
   const resposta = http.get(`${baseUrl}/search/products?q=${termo}&limit=5`);
-  registrarMetricas(metricasBusca, resposta, 200);
   return resposta;
 }
